@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">环境伪装 EnvSpoofer</string>
+    <string name="xposed_description">录制当前位置/Wi-Fi/蓝牙/基站环境快照并随时随地全局或分应用覆盖设备状态（Root + LSPosed）</string>
+</resources>
